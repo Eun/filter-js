@@ -128,6 +128,10 @@ npm test
 npm run build
 ```
 
+## Related
+
+- [Eun/filter-go](https://github.com/Eun/filter-go): the Go port of this syntax, with `Match` (in-memory) and `BuildWhere` (SQL `WHERE` generation) backends.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
