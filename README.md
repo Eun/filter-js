@@ -132,6 +132,15 @@ npm run build
 
 - [Eun/filter-go](https://github.com/Eun/filter-go): the Go port of this syntax, with `Match` (in-memory) and `BuildWhere` (SQL `WHERE` generation) backends.
 
+## Releases
+
+Merged pull requests are categorised by label: `feat` (features), `fix` (bug
+fixes) and `chore` (maintenance), plus `breaking` for breaking changes. Labels
+are applied automatically from the pull request title prefix (`feat:`, `fix:`,
+`chore:`) and can be set manually. [release-drafter](https://github.com/release-drafter/release-drafter)
+keeps a draft release up to date with these changes and picks the next version.
+Publishing a release is a manual step.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
